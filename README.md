@@ -86,3 +86,7 @@ GlioSight, TEKNOFEST 2026 Onkolojide 3T yarışma şartnamesindeki **12 ana kate
 
 ---
 *Bu doküman TEKNOFEST 2026 yarışma kriterlerinin en üst seviyesini karşılamak üzere tasarlanmıştır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
