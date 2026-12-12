@@ -1,5 +1,5 @@
 <!-- TEKNOFEST-REPOSITORY-NAME:START -->
-> **Canonical repository:** `teknofest-onkoloji-3t-glio-sight`
+> **Canonical repository:** `teknofest-onkoloji-3t-umut`
 <!-- TEKNOFEST-REPOSITORY-NAME:END -->
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ![Onkolojide 3T Banner](assets/oncology_3t_premium_banner.png)
 
-# 🔬 GlioSight — Multimodal MRI & Biotech AI Platform (v3.1 Kapsamlı Sürüm)
+# 🔬 UMUT-3T — Multimodal MRI & Biotech AI Platform (v3.1 Kapsamlı Sürüm)
 > **TEKNOFEST 2026: Onkolojide 3T Yarışması — Tam Kapsamlı (12/12) Egemenlik Seviyesi Karar Destek Sistemi**
 
 [![Python](https://img.shields.io/badge/Python-3.9+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
@@ -19,7 +19,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-Premium_Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-GlioSight, **TEKNOFEST 2026 Onkolojide 3T** yarışmasının tüm teknik kategorilerini (1-12) kapsayan en gelişmiş yapay zeka ekosistemidir. 
+UMUT-3T, **TEKNOFEST 2026 Onkolojide 3T** yarışmasının tüm teknik kategorilerini (1-12) kapsayan en gelişmiş yapay zeka ekosistemidir. 
 **v3.1 Güncellemesi:** Yapay Zeka Klinik Asistan (Chatbot), İlaç-Protein etkileşim ağ grafikleri (Network Graph) ve V3.0'ın interaktif grafik özellikleri ile güçlendirilmiştir.
 
 > **Not:** Bu proje **ARAT Takımı** altında geliştirilmektedir.
@@ -64,7 +64,7 @@ Giyilebilir cihazlardan gelen HRV ve uyku verileriyle AI tabanlı ağrı şiddet
 │   ├── inference/      # AI Model çıkarım boru hatları (Radiogenomics, RANO, XAI)
 │   ├── models/         # 3D U-Net, Survival ve MGMT mimarileri
 │   ├── utils/          # Algoloji, Biyoteknoloji, Radyasyon ve Cerrahi araçları
-│   └── main.py         # GlioSight Egemenlik Motoru (Sovereignty Engine)
+│   └── main.py         # UMUT-3T Egemenlik Motoru (Sovereignty Engine)
 ├── experiments/        # Eğitim konfigürasyonları ve analiz metrikleri
 ├── docs/               # Yarışma rapor taslakları (ÖDR, YFR), Etik ve KVKK dokümanları
 └── requirements.txt    # Gerekli kütüphaneler
@@ -76,8 +76,8 @@ Giyilebilir cihazlardan gelen HRV ve uyku verileriyle AI tabanlı ağrı şiddet
 
 ### 4.1. Kurulum
 ```bash
-git clone https://github.com/bahattinyunus/teknofest-onkoloji-3t-glio-sight.git
-cd teknofest-onkoloji-3t-glio-sight
+git clone https://github.com/bahattinyunus/teknofest-onkoloji-3t-umut.git
+cd teknofest-onkoloji-3t-umut
 pip install -r requirements.txt
 ```
 
@@ -90,7 +90,7 @@ streamlit run src/api/dashboard.py
 ---
 
 ## 📅 5. Teknik Uyumluluk (ÖDR/YFR)
-GlioSight, TEKNOFEST 2026 Onkolojide 3T yarışma şartnamesindeki **12 ana kategorinin tamamını** (yazılım, AI, biyoteknoloji ve biyomedikal cihaz) doğrudan kapsamaktadır. 
+UMUT-3T, TEKNOFEST 2026 Onkolojide 3T yarışma şartnamesindeki **12 ana kategorinin tamamını** (yazılım, AI, biyoteknoloji ve biyomedikal cihaz) doğrudan kapsamaktadır. 
 
 *Detaylı teknik uyumluluk matrisi için:* `docs/TEKNOFEST_TECHNICAL_COMPLIANCE.md`
 
