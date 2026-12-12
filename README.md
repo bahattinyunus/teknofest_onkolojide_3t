@@ -1,3 +1,7 @@
+<!-- TEKNOFEST-REPOSITORY-NAME:START -->
+> **Canonical repository:** `teknofest-onkoloji-3t-glio-sight`
+<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+
 <p align="center">
   <a href="https://www.teknofest.org/">
     <img src="https://img.shields.io/badge/TEKNOFEST_PROJECT-ARAT_DYNAMICS-0B3D91?style=for-the-badge" alt="TEKNOFEST Project by Arat Dynamics" />
@@ -72,8 +76,8 @@ Giyilebilir cihazlardan gelen HRV ve uyku verileriyle AI tabanlı ağrı şiddet
 
 ### 4.1. Kurulum
 ```bash
-git clone https://github.com/bahattinyunus/teknofest_onkolojide_3t.git
-cd teknofest_onkolojide_3t
+git clone https://github.com/bahattinyunus/teknofest-onkoloji-3t-glio-sight.git
+cd teknofest-onkoloji-3t-glio-sight
 pip install -r requirements.txt
 ```
 
